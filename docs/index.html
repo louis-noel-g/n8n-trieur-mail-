@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>n8n — Tri Gmail avec IA</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;margin:0;background:#0b1220;color:#e8eefc}
+.wrap{max-width:980px;margin:0 auto;padding:48px 20px}
+.card{background:#121b2e;border:1px solid #24304e;border-radius:16px;padding:22px;margin:18px 0}
+h1{font-size:34px;margin:0 0 8px}
+h2{font-size:20px;margin:0 0 10px}
+p{line-height:1.6;color:#cbd6f3;margin:0 0 12px}
+.img-container{display:flex;justify-content:center;margin-top:15px}
+img{width:50%;border-radius:14px;border:1px solid #24304e}
+.description{font-size:14px;opacity:0.85;margin-bottom:15px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>n8n — Tri Gmail avec IA</h1>
+
+<div class="card">
+<h2>1) Déclencheur Gmail</h2>
+<p class="description">
+Surveille automatiquement la boîte de réception et déclenche le workflow dès qu’un nouvel email arrive.
+Récupère ensuite le message complet pour traitement.
+</p>
+<div class="img-container">
+<img src="assets/img/01-gmail-trigger.png" alt="Gmail Trigger">
+</div>
+</div>
+
+<div class="card">
+<h2>2) Classification par IA</h2>
+<p class="description">
+L’agent IA analyse le contenu (From, Subject, Snippet, Body) et retourne une seule catégorie
+parmi les six possibles, sans règles statiques.
+</p>
+<div class="img-container">
+<img src="assets/img/02-ai-agent.png" alt="AI Agent">
+</div>
+</div>
+
+<div class="card">
+<h2>3) Routage & Application des Labels</h2>
+<p class="description">
+Le Switch route vers la bonne branche puis Gmail applique automatiquement
+le label correspondant pour classer le message.
+</p>
+<div class="img-container">
+<img src="assets/img/03-switch-labels.png" alt="Switch Labels">
+</div>
+</div>
+
+</div>
+</body>
+</html>
